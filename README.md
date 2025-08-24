@@ -1,7 +1,9 @@
 <h1 align="center">Hi 👋, I'm Rafael Tapia</h1>
 <h3 align="center">A Master's Thesis Student in Data Science from Chile</h3>
 
-- 🌱 I’m currently learning **physics for modeling impacts and collisions, with applications in computational mechanics and advanced simulations.**
+- 🌱 I’m currently learning **physics for modeling impacts and collisions, with applications in computational mechanics and advanced simulations and researching generative models for my thesis, including diffusion models and denoising, symmetry enforcement in 3D models via unit spheres, and representation shifts in multinomial models when updating them with new data via fine tuning.**
+
+- ⚡ Fun fact: I enjoy **playing video games,training, and spending time with my pets**.
 
 - 📫 How to reach me **rafaeltapiagz@gmail.com**
 
